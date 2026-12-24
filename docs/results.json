@@ -1,0 +1,18 @@
+{
+  "test_tickets": 600,
+  "team_accuracy": 0.92,
+  "keyword_baseline_accuracy": 0.797,
+  "auto_reply_rate": 0.907,
+  "auto_reply_correct": 1.0,
+  "routing_errors_caught_by_escalation": "48/48",
+  "urgent_recall": 0.942,
+  "vague_tickets_escalated": "56/56",
+  "median_ms_per_ticket": 1.36,
+  "unseen_wording": {
+    "tickets": 16,
+    "team_accuracy": 0.812,
+    "auto_reply_rate": 0.25,
+    "auto_reply_correct": "3/4",
+    "wrong_team_escalated": "3/3"
+  }
+}
